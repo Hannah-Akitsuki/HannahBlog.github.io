@@ -1,0 +1,968 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/fluid.png">
+  <link rel="icon" href="/img/fluid.png">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Hannah">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="软件工程重点大全（期末复习版） 考点分布：20% 选择题 + 30% 简答题 + 50% 综合题重点模块：用例图、类图、判定表、关键路径、获得值分析、基本路径测试、职业道德、团队组织、过程模型、风险曝光度、内聚耦合   一、软件与软件工程基础1. 软件的三要素 程序：指令集合，满足功能与性能需求 数据：使程序能正确处理信息的数据结构 文档：描述程序操作与使用的相关资料  2. 软件与硬件的区别 软">
+<meta property="og:type" content="article">
+<meta property="og:title" content="软件工程重点大全">
+<meta property="og:url" content="http://example.com/2026/03/28/%E6%B5%8B%E8%AF%95%E6%96%87%E7%AB%A0/index.html">
+<meta property="og:site_name" content="Hannah">
+<meta property="og:description" content="软件工程重点大全（期末复习版） 考点分布：20% 选择题 + 30% 简答题 + 50% 综合题重点模块：用例图、类图、判定表、关键路径、获得值分析、基本路径测试、职业道德、团队组织、过程模型、风险曝光度、内聚耦合   一、软件与软件工程基础1. 软件的三要素 程序：指令集合，满足功能与性能需求 数据：使程序能正确处理信息的数据结构 文档：描述程序操作与使用的相关资料  2. 软件与硬件的区别 软">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-03-28T08:35:20.000Z">
+<meta property="article:modified_time" content="2026-03-28T05:28:11.431Z">
+<meta property="article:author" content="Hannah">
+<meta property="article:tag" content="原创">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+  
+  <title>软件工程重点大全 - Hannah</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>Hannah</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-tags-fill"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="软件工程重点大全"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-03-28 16:35" pubdate>
+          2026年3月28日 下午
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          1.6k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          14 分钟
+        
+      </span>
+    
+
+    
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">软件工程重点大全</h1>
+            
+            
+              <div class="markdown-body">
+                
+                <h1 id="软件工程重点大全（期末复习版）"><a href="#软件工程重点大全（期末复习版）" class="headerlink" title="软件工程重点大全（期末复习版）"></a>软件工程重点大全（期末复习版）</h1><blockquote>
+<p>考点分布：20% 选择题 + 30% 简答题 + 50% 综合题<br>重点模块：用例图、类图、判定表、关键路径、获得值分析、基本路径测试、职业道德、团队组织、过程模型、风险曝光度、内聚耦合</p>
+</blockquote>
+<hr>
+<h2 id="一、软件与软件工程基础"><a href="#一、软件与软件工程基础" class="headerlink" title="一、软件与软件工程基础"></a>一、软件与软件工程基础</h2><h3 id="1-软件的三要素"><a href="#1-软件的三要素" class="headerlink" title="1. 软件的三要素"></a>1. 软件的三要素</h3><ul>
+<li>程序：指令集合，满足功能与性能需求</li>
+<li>数据：使程序能正确处理信息的数据结构</li>
+<li>文档：描述程序操作与使用的相关资料</li>
+</ul>
+<h3 id="2-软件与硬件的区别"><a href="#2-软件与硬件的区别" class="headerlink" title="2. 软件与硬件的区别"></a>2. 软件与硬件的区别</h3><ul>
+<li>软件是设计开发的，不是生产制造</li>
+<li>软件不会磨损，不断变更是软件退化的主因</li>
+<li>基于构件的构造模式</li>
+</ul>
+<h3 id="3-系统软件特点（简答题）"><a href="#3-系统软件特点（简答题）" class="headerlink" title="3. 系统软件特点（简答题）"></a>3. 系统软件特点（简答题）</h3><ul>
+<li>与计算机硬件大量交互</li>
+<li>多用户大量使用</li>
+<li>需要调度、资源共享与复杂进程同步</li>
+<li>复杂的数据结构与多种外部接口</li>
+</ul>
+<h3 id="4-遗留软件（定义）"><a href="#4-遗留软件（定义）" class="headerlink" title="4. 遗留软件（定义）"></a>4. 遗留软件（定义）</h3><p>开发年代久远且一直在使用，在使用过程中被不断修改以满足商业需要和计算平台变化，仍支持核心业务。</p>
+<h3 id="5-软件维护四类"><a href="#5-软件维护四类" class="headerlink" title="5. 软件维护四类"></a>5. 软件维护四类</h3><ol>
+<li><strong>改正性维护</strong>：修复 bug、逻辑错误</li>
+<li><strong>适应性维护</strong>：适配环境变化（系统、硬件、政策）</li>
+<li><strong>完善性维护</strong>：扩充功能、提升性能</li>
+<li><strong>预防性维护</strong>：提高可维护性、可靠性（重构、注释）</li>
+</ol>
+<h3 id="6-软件工程定义（简答题）"><a href="#6-软件工程定义（简答题）" class="headerlink" title="6. 软件工程定义（简答题）"></a>6. 软件工程定义（简答题）</h3><p>将系统化、规范化、可量化的方法应用于软件的开发、运行和维护，即将工程化方法应用于软件。</p>
+<h3 id="7-软件工程-7-原则"><a href="#7-软件工程-7-原则" class="headerlink" title="7. 软件工程 7 原则"></a>7. 软件工程 7 原则</h3><ol>
+<li>存在价值</li>
+<li>保持简洁</li>
+<li>保持愿景</li>
+<li>关注使用者</li>
+<li>面向未来</li>
+<li>提前计划复用</li>
+<li>认真思考</li>
+</ol>
+<hr>
+<h2 id="二、软件过程模型"><a href="#二、软件过程模型" class="headerlink" title="二、软件过程模型"></a>二、软件过程模型</h2><h3 id="1-通用过程框架-5-个活动"><a href="#1-通用过程框架-5-个活动" class="headerlink" title="1. 通用过程框架 5 个活动"></a>1. 通用过程框架 5 个活动</h3><p>沟通 → 策划 → 建模 → 构建 → 部署</p>
+<h3 id="2-瀑布模型"><a href="#2-瀑布模型" class="headerlink" title="2. 瀑布模型"></a>2. 瀑布模型</h3><ul>
+<li>需求明确、小型项目、顺序执行</li>
+<li>优点：阶段清晰、文档完备</li>
+<li>缺点：不适应需求变更、可执行版本太晚、风险集中</li>
+</ul>
+<h3 id="3-V-模型"><a href="#3-V-模型" class="headerlink" title="3. V 模型"></a>3. V 模型</h3><p>瀑布模型变体，强调测试与开发阶段一一对应。</p>
+<h3 id="4-增量模型"><a href="#4-增量模型" class="headerlink" title="4. 增量模型"></a>4. 增量模型</h3><ul>
+<li>需求不清、需快速交付可用版本</li>
+<li>优点：短时间交付、风险低、可逐步加人</li>
+<li>缺点：拆分功能难、公共模块难设计</li>
+</ul>
+<h3 id="5-演化模型"><a href="#5-演化模型" class="headerlink" title="5. 演化模型"></a>5. 演化模型</h3><ul>
+<li><strong>原型模型</strong>：需求不明确，快速构建原型</li>
+<li><strong>螺旋模型</strong>：风险驱动，适合大型高风险项目</li>
+</ul>
+<h3 id="6-敏捷价值观"><a href="#6-敏捷价值观" class="headerlink" title="6. 敏捷价值观"></a>6. 敏捷价值观</h3><p>沟通、简单、反馈、勇气、谦逊</p>
+<hr>
+<h2 id="三、需求工程"><a href="#三、需求工程" class="headerlink" title="三、需求工程"></a>三、需求工程</h2><h3 id="1-需求工程-7-个活动"><a href="#1-需求工程-7-个活动" class="headerlink" title="1. 需求工程 7 个活动"></a>1. 需求工程 7 个活动</h3><p>起始 → 获取 → 细化 → 协商 → 规格说明 → 确认 → 管理</p>
+<h3 id="2-需求建模-4-类方法"><a href="#2-需求建模-4-类方法" class="headerlink" title="2. 需求建模 4 类方法"></a>2. 需求建模 4 类方法</h3><ul>
+<li>基于场景：用例图、活动图</li>
+<li>基于类：类图、CRC</li>
+<li>行为元素：状态图</li>
+<li>面向流：DFD 数据流图</li>
+</ul>
+<h3 id="3-用例图元素"><a href="#3-用例图元素" class="headerlink" title="3. 用例图元素"></a>3. 用例图元素</h3><ul>
+<li>参与者：用户、外部系统</li>
+<li>用例：系统功能</li>
+<li>关系：关联、泛化、包含、扩展</li>
+</ul>
+<h3 id="4-QFD-三类需求"><a href="#4-QFD-三类需求" class="headerlink" title="4. QFD 三类需求"></a>4. QFD 三类需求</h3><ul>
+<li>正常需求：用户明确提出</li>
+<li>期望需求：隐含基础功能</li>
+<li>令人兴奋需求：超预期增值功能</li>
+</ul>
+<hr>
+<h2 id="四、软件设计"><a href="#四、软件设计" class="headerlink" title="四、软件设计"></a>四、软件设计</h2><h3 id="1-核心设计原则"><a href="#1-核心设计原则" class="headerlink" title="1. 核心设计原则"></a>1. 核心设计原则</h3><p>抽象、模块化、信息隐蔽、关注点分离、<strong>高内聚低耦合</strong></p>
+<h3 id="2-内聚类型（从低到高）"><a href="#2-内聚类型（从低到高）" class="headerlink" title="2. 内聚类型（从低到高）"></a>2. 内聚类型（从低到高）</h3><ol>
+<li>巧合内聚</li>
+<li>逻辑内聚</li>
+<li>时间内聚</li>
+<li>过程内聚</li>
+<li>通信内聚</li>
+<li>顺序内聚</li>
+<li>功能内聚（最优）</li>
+</ol>
+<h3 id="3-耦合类型（从高到低）"><a href="#3-耦合类型（从高到低）" class="headerlink" title="3. 耦合类型（从高到低）"></a>3. 耦合类型（从高到低）</h3><ol>
+<li>内容耦合</li>
+<li>公共耦合</li>
+<li>外部耦合</li>
+<li>控制耦合</li>
+<li>标记耦合</li>
+<li>数据耦合</li>
+<li>非直接耦合（最优）</li>
+</ol>
+<h3 id="4-面向对象设计原则"><a href="#4-面向对象设计原则" class="headerlink" title="4. 面向对象设计原则"></a>4. 面向对象设计原则</h3><ul>
+<li>开闭原则 OCP</li>
+<li>里氏替换原则 LSP</li>
+<li>依赖倒置原则 DIP</li>
+<li>接口分离原则 ISP</li>
+</ul>
+<hr>
+<h2 id="五、软件测试"><a href="#五、软件测试" class="headerlink" title="五、软件测试"></a>五、软件测试</h2><h3 id="1-测试阶段"><a href="#1-测试阶段" class="headerlink" title="1. 测试阶段"></a>1. 测试阶段</h3><p>单元测试 → 集成测试 → 系统测试 → 验收测试</p>
+<h3 id="2-测试分类"><a href="#2-测试分类" class="headerlink" title="2. 测试分类"></a>2. 测试分类</h3><ul>
+<li>黑盒：只看输入输出</li>
+<li>白盒：看内部逻辑与路径</li>
+<li>静态：不运行程序</li>
+<li>动态：运行程序</li>
+</ul>
+<h3 id="3-基本路径测试"><a href="#3-基本路径测试" class="headerlink" title="3. 基本路径测试"></a>3. 基本路径测试</h3><ul>
+<li>环路复杂度：<code>V(G) = 区域数 = E-N+2 = P+1</code></li>
+<li>保证每条语句至少执行一次</li>
+</ul>
+<h3 id="4-等价类-边界值"><a href="#4-等价类-边界值" class="headerlink" title="4. 等价类 &amp; 边界值"></a>4. 等价类 &amp; 边界值</h3><ul>
+<li>等价类：划分有效&#x2F;无效输入</li>
+<li>边界值：取边界点、刚超边界、刚低于边界</li>
+</ul>
+<h3 id="5-集成测试"><a href="#5-集成测试" class="headerlink" title="5. 集成测试"></a>5. 集成测试</h3><ul>
+<li>自顶向下：需要桩</li>
+<li>自底向上：需要驱动</li>
+</ul>
+<h3 id="6-回归测试"><a href="#6-回归测试" class="headerlink" title="6. 回归测试"></a>6. 回归测试</h3><p>修改代码后重测，防止引入新错误。</p>
+<hr>
+<h2 id="六、项目管理"><a href="#六、项目管理" class="headerlink" title="六、项目管理"></a>六、项目管理</h2><h3 id="1-关键路径-CPM"><a href="#1-关键路径-CPM" class="headerlink" title="1. 关键路径 CPM"></a>1. 关键路径 CPM</h3><ul>
+<li>总浮动为 0、工期最长的路径</li>
+<li>决定项目最短完成时间</li>
+</ul>
+<h3 id="2-挣值分析-EVA"><a href="#2-挣值分析-EVA" class="headerlink" title="2. 挣值分析 EVA"></a>2. 挣值分析 EVA</h3><ul>
+<li>BCWS：计划工作预算</li>
+<li>BCWP：已完成工作预算（挣值）</li>
+<li>ACWP：实际成本</li>
+<li>SPI &#x3D; BCWP&#x2F;BCWS（进度）</li>
+<li>CPI &#x3D; BCWP&#x2F;ACWP（成本）</li>
+</ul>
+<h3 id="3-风险曝光度"><a href="#3-风险曝光度" class="headerlink" title="3. 风险曝光度"></a>3. 风险曝光度</h3><p><code>RE = 风险概率 × 风险成本</code></p>
+<h3 id="4-团队组织"><a href="#4-团队组织" class="headerlink" title="4. 团队组织"></a>4. 团队组织</h3><ul>
+<li>封闭式：层级强、创新弱</li>
+<li>随机式：松散、依赖主动</li>
+<li>开放式：兼顾可控与创新</li>
+<li>同步式：按问题划分、沟通少</li>
+</ul>
+<h3 id="5-软件工程师职业道德"><a href="#5-软件工程师职业道德" class="headerlink" title="5. 软件工程师职业道德"></a>5. 软件工程师职业道德</h3><ul>
+<li>个人责任感</li>
+<li>需求敏锐</li>
+<li>诚实</li>
+<li>抗压</li>
+<li>公平</li>
+<li>注重细节</li>
+<li>务实</li>
+</ul>
+<hr>
+<h2 id="七、综合题高频考点"><a href="#七、综合题高频考点" class="headerlink" title="七、综合题高频考点"></a>七、综合题高频考点</h2><ol>
+<li>用例图绘制</li>
+<li>类图设计</li>
+<li>判定表绘制（条件 + 结果）</li>
+<li>关键路径分析（正推、逆推、浮动时间）</li>
+<li>获得值分析计算</li>
+<li>基本路径测试（流图 + 环路复杂度）</li>
+<li>内聚耦合判断与解释</li>
+</ol>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/Java/" class="category-chain-item">Java</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/%E5%8E%9F%E5%88%9B/" class="print-no-link">#原创</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>软件工程重点大全</div>
+      <div>http://example.com/2026/03/28/测试文章/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>Hannah</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2026年3月28日</div>
+        </div>
+      
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/2026/03/28/hello-world/" title="Hello World">
+                        <span class="hidden-mobile">Hello World</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    function isExpandAllEnabled() {
+      return CONFIG.toc && CONFIG.toc.expand_all === true;
+    }
+    function expandAllToc() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
+    }
+    function updateTocToggle($li, $childList) {
+      var $toggle = $li.children('.toc-toggle');
+      if ($toggle.length === 0) { return; }
+      var collapsed = $childList.hasClass('tocbot-is-collapsed');
+      $toggle
+        .toggleClass('toc-toggle-collapsed', collapsed)
+        .toggleClass('toc-toggle-expanded', !collapsed);
+    }
+    function bindTocToggle() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .toc-list-item').each(function() {
+        var $li = jQuery(this);
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) {
+          if ($li.children('.toc-toggle').length === 0) {
+            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
+          }
+          return;
+        }
+
+        if ($li.children('.toc-toggle').length === 0) {
+          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
+        }
+        updateTocToggle($li, $childList);
+      });
+      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var $li = jQuery(this).parent('.toc-list-item');
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) { return; }
+        $childList.toggleClass('tocbot-is-collapsed');
+        updateTocToggle($li, $childList);
+      });
+      if (!window.__tocToggleObserver) {
+        window.__tocToggleObserver = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
+            var $list = jQuery(mutation.target);
+            var $li = $list.parent('.toc-list-item');
+            if ($li.length === 0) { return; }
+            updateTocToggle($li, $list);
+          });
+        });
+        jQuery('#toc-body ol').each(function() {
+          window.__tocToggleObserver.observe(this, { attributes: true });
+        });
+      }
+    }
+    var tocConfig = Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc);
+    if (isExpandAllEnabled()) {
+      tocConfig.collapseDepth = 6;
+    }
+    window.tocbot.init(tocConfig);
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+    expandAllToc();
+    bindTocToggle();
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+        expandAllToc();
+        bindTocToggle();
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script  src="/js/local-search.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>
