@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Hannah</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://hannah-akitsuki.github.io/HannahBlog.github.io/</id>
+  <link href="https://hannah-akitsuki.github.io/HannahBlog.github.io/" rel="alternate"/>
+  <link href="https://hannah-akitsuki.github.io/HannahBlog.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Hannah</rights>
+  <subtitle>Hannah</subtitle>
+  <title>Hannah</title>
+  <updated>2026-03-28T04:50:18.038Z</updated>
+  <entry>
+    <author>
+      <name>Hannah</name>
+    </author>
+    <id>https://hannah-akitsuki.github.io/HannahBlog.github.io/2026/03/28/hello-world/</id>
+    <link href="https://hannah-akitsuki.github.io/HannahBlog.github.io/2026/03/28/hello-world/"/>
+    <published>2026-03-28T04:50:18.038Z</published>
+    <summary>
+      <![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\HannahBlog.github.io\assets\css\APlayer.min.css"><script]]>
+    </summary>
+    <title>Hello World</title>
+    <updated>2026-03-28T04:50:18.038Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Hannah</name>
+    </author>
+    <category term="学习笔记" scheme="https://hannah-akitsuki.github.io/HannahBlog.github.io/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
+    <category term="软件工程" scheme="https://hannah-akitsuki.github.io/HannahBlog.github.io/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    <id>https://hannah-akitsuki.github.io/HannahBlog.github.io/2026/03/28/%E7%AC%94%E8%AE%B0/</id>
+    <link href="https://hannah-akitsuki.github.io/HannahBlog.github.io/2026/03/28/%E7%AC%94%E8%AE%B0/"/>
+    <published>2026-03-27T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\HannahBlog.github.io\assets\css\APlayer.min.css"><script]]>
+    </summary>
+    <title>软件工程重点笔记</title>
+    <updated>2026-03-28T07:59:23.472Z</updated>
+  </entry>
+</feed>
