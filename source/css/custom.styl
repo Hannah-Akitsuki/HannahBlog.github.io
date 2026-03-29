@@ -1,0 +1,46 @@
+/* 自定义样式，让博客更有新意 */
+
+/* 添加渐变背景 */
+body {
+  background: linear-gradient(135deg, #f0f8ff 0%, #e6f7ff 100%);
+}
+
+/* 暗色模式下的渐变 */
+[data-theme="dark"] body {
+  background: linear-gradient(135deg, #181c27 0%, #252d38 100%);
+}
+
+/* 添加一些动画效果到文章卡片 */
+.post-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* 自定义导航栏 */
+.navbar {
+  background: linear-gradient(90deg, #4a90e2 0%, #5ba0f2 100%);
+}
+
+/* 粒子背景容器 */
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* 图片放大效果 */
+img {
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
